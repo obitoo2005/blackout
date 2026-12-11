@@ -14,6 +14,24 @@ A local DNS firewall for Android that kills ad, tracker and telemetry domains be
 - **Runs itself** — foreground service, reboot receiver, always-on VPN compatible (leave Android's "Block connections without VPN" lockdown off — Blackout only routes DNS).
 - **No telemetry** — the app has no analytics SDK, no account, no ads, and stores no browsing history.
 
+## Blocklist CSV
+
+[`blocklist.csv`](blocklist.csv) is the bundled seed list in plain CSV form — one row per domain with its category and source:
+
+```csv
+domain,category,source
+2mdn.net,Ad exchanges & mobile ad SDKs,blackout-seed
+doubleclick.net,Ad exchanges & mobile ad SDKs,blackout-seed
+```
+
+Regenerate it after editing `app/src/main/assets/blocklist.txt`:
+
+```bash
+python tools/export_csv.py
+```
+
+The much larger community lists are not committed; the app downloads them on demand and keeps them in private storage.
+
 ## Install
 
 1. Open the **Actions** tab → latest green **Android CI** run → download the `blackout-apk` artifact.

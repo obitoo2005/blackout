@@ -1,0 +1,138 @@
+domain,category,source
+2mdn.net,Ad exchanges & mobile ad SDKs,blackout-seed
+aarki.com,Ad exchanges & mobile ad SDKs,blackout-seed
+adcolony.com,Ad exchanges & mobile ad SDKs,blackout-seed
+adform.net,Ad exchanges & mobile ad SDKs,blackout-seed
+adikteev.com,Ad exchanges & mobile ad SDKs,blackout-seed
+adnxs.com,Ad exchanges & mobile ad SDKs,blackout-seed
+adotmob.com,Ad exchanges & mobile ad SDKs,blackout-seed
+adroll.com,Ad exchanges & mobile ad SDKs,blackout-seed
+adsafeprotected.com,Ad exchanges & mobile ad SDKs,blackout-seed
+adservice.google.com,Ad exchanges & mobile ad SDKs,blackout-seed
+adsquare.com,Ad exchanges & mobile ad SDKs,blackout-seed
+adsrvr.org,Ad exchanges & mobile ad SDKs,blackout-seed
+adsterra.com,Ad exchanges & mobile ad SDKs,blackout-seed
+amazon-adsystem.com,Ad exchanges & mobile ad SDKs,blackout-seed
+appier.net,Ad exchanges & mobile ad SDKs,blackout-seed
+applovin.com,Ad exchanges & mobile ad SDKs,blackout-seed
+appnexus.com,Ad exchanges & mobile ad SDKs,blackout-seed
+bidswitch.net,Ad exchanges & mobile ad SDKs,blackout-seed
+casalemedia.com,Ad exchanges & mobile ad SDKs,blackout-seed
+chartboost.com,Ad exchanges & mobile ad SDKs,blackout-seed
+connatix.com,Ad exchanges & mobile ad SDKs,blackout-seed
+contextweb.com,Ad exchanges & mobile ad SDKs,blackout-seed
+criteo.com,Ad exchanges & mobile ad SDKs,blackout-seed
+criteo.net,Ad exchanges & mobile ad SDKs,blackout-seed
+digitalturbine.com,Ad exchanges & mobile ad SDKs,blackout-seed
+doubleclick.net,Ad exchanges & mobile ad SDKs,blackout-seed
+doubleverify.com,Ad exchanges & mobile ad SDKs,blackout-seed
+exelator.com,Ad exchanges & mobile ad SDKs,blackout-seed
+exoclick.com,Ad exchanges & mobile ad SDKs,blackout-seed
+fyber.com,Ad exchanges & mobile ad SDKs,blackout-seed
+googleadservices.com,Ad exchanges & mobile ad SDKs,blackout-seed
+googlesyndication.com,Ad exchanges & mobile ad SDKs,blackout-seed
+gumgum.com,Ad exchanges & mobile ad SDKs,blackout-seed
+inmobi.com,Ad exchanges & mobile ad SDKs,blackout-seed
+ironsrc.com,Ad exchanges & mobile ad SDKs,blackout-seed
+liftoff.io,Ad exchanges & mobile ad SDKs,blackout-seed
+mintegral.com,Ad exchanges & mobile ad SDKs,blackout-seed
+moatads.com,Ad exchanges & mobile ad SDKs,blackout-seed
+moloco.com,Ad exchanges & mobile ad SDKs,blackout-seed
+mopub.com,Ad exchanges & mobile ad SDKs,blackout-seed
+onclickads.net,Ad exchanges & mobile ad SDKs,blackout-seed
+openx.net,Ad exchanges & mobile ad SDKs,blackout-seed
+outbrain.com,Ad exchanges & mobile ad SDKs,blackout-seed
+pangle.io,Ad exchanges & mobile ad SDKs,blackout-seed
+popads.net,Ad exchanges & mobile ad SDKs,blackout-seed
+popcash.net,Ad exchanges & mobile ad SDKs,blackout-seed
+propellerads.com,Ad exchanges & mobile ad SDKs,blackout-seed
+pubmatic.com,Ad exchanges & mobile ad SDKs,blackout-seed
+rubiconproject.com,Ad exchanges & mobile ad SDKs,blackout-seed
+sharethrough.com,Ad exchanges & mobile ad SDKs,blackout-seed
+smaato.com,Ad exchanges & mobile ad SDKs,blackout-seed
+smartadserver.com,Ad exchanges & mobile ad SDKs,blackout-seed
+smartclip.net,Ad exchanges & mobile ad SDKs,blackout-seed
+spotxchange.com,Ad exchanges & mobile ad SDKs,blackout-seed
+startapp.com,Ad exchanges & mobile ad SDKs,blackout-seed
+supersonicads.com,Ad exchanges & mobile ad SDKs,blackout-seed
+taboola.com,Ad exchanges & mobile ad SDKs,blackout-seed
+tapjoy.com,Ad exchanges & mobile ad SDKs,blackout-seed
+teads.tv,Ad exchanges & mobile ad SDKs,blackout-seed
+tremorhub.com,Ad exchanges & mobile ad SDKs,blackout-seed
+triplelift.com,Ad exchanges & mobile ad SDKs,blackout-seed
+unityads.unity3d.com,Ad exchanges & mobile ad SDKs,blackout-seed
+vungle.com,Ad exchanges & mobile ad SDKs,blackout-seed
+yieldlab.net,Ad exchanges & mobile ad SDKs,blackout-seed
+yieldmo.com,Ad exchanges & mobile ad SDKs,blackout-seed
+analytics.google.com,Analytics & telemetry endpoints,blackout-seed
+appmetrica.yandex.com,Analytics & telemetry endpoints,blackout-seed
+appmetrica.yandex.net,Analytics & telemetry endpoints,blackout-seed
+bat.bing.com,Analytics & telemetry endpoints,blackout-seed
+google-analytics.com,Analytics & telemetry endpoints,blackout-seed
+googletagmanager.com,Analytics & telemetry endpoints,blackout-seed
+googletagservices.com,Analytics & telemetry endpoints,blackout-seed
+hm.baidu.com,Analytics & telemetry endpoints,blackout-seed
+mc.yandex.ru,Analytics & telemetry endpoints,blackout-seed
+umeng.com,Analytics & telemetry endpoints,blackout-seed
+adjust.com,Mobile attribution & deep-link trackers,blackout-seed
+adjust.world,Mobile attribution & deep-link trackers,blackout-seed
+app.link,Mobile attribution & deep-link trackers,blackout-seed
+appsflyer.com,Mobile attribution & deep-link trackers,blackout-seed
+bnc.lt,Mobile attribution & deep-link trackers,blackout-seed
+branch.io,Mobile attribution & deep-link trackers,blackout-seed
+kochava.com,Mobile attribution & deep-link trackers,blackout-seed
+singular.net,Mobile attribution & deep-link trackers,blackout-seed
+ads-twitter.com,Platform pixels,blackout-seed
+ads.tiktok.com,Platform pixels,blackout-seed
+analytics.snapchat.com,Platform pixels,blackout-seed
+analytics.tiktok.com,Platform pixels,blackout-seed
+analytics.twitter.com,Platform pixels,blackout-seed
+connect.facebook.net,Platform pixels,blackout-seed
+log.tiktokv.com,Platform pixels,blackout-seed
+tr.snapchat.com,Platform pixels,blackout-seed
+amplitude.com,SaaS analytics & session replay,blackout-seed
+app-measurement.com,SaaS analytics & session replay,blackout-seed
+chartbeat.com,SaaS analytics & session replay,blackout-seed
+clarity.ms,SaaS analytics & session replay,blackout-seed
+crazyegg.com,SaaS analytics & session replay,blackout-seed
+datadoghq.com,SaaS analytics & session replay,blackout-seed
+fullstory.com,SaaS analytics & session replay,blackout-seed
+heapanalytics.com,SaaS analytics & session replay,blackout-seed
+hotjar.com,SaaS analytics & session replay,blackout-seed
+inspectlet.com,SaaS analytics & session replay,blackout-seed
+luckyorange.com,SaaS analytics & session replay,blackout-seed
+matomo.cloud,SaaS analytics & session replay,blackout-seed
+mixpanel.com,SaaS analytics & session replay,blackout-seed
+mouseflow.com,SaaS analytics & session replay,blackout-seed
+mparticle.com,SaaS analytics & session replay,blackout-seed
+nr-data.net,SaaS analytics & session replay,blackout-seed
+optimizely.com,SaaS analytics & session replay,blackout-seed
+parsely.com,SaaS analytics & session replay,blackout-seed
+segment.io,SaaS analytics & session replay,blackout-seed
+smartlook.com,SaaS analytics & session replay,blackout-seed
+statcounter.com,SaaS analytics & session replay,blackout-seed
+vwo.com,SaaS analytics & session replay,blackout-seed
+1rx.io,Web & display trackers,blackout-seed
+33across.com,Web & display trackers,blackout-seed
+advertising.com,Web & display trackers,blackout-seed
+agkn.com,Web & display trackers,blackout-seed
+bluekai.com,Web & display trackers,blackout-seed
+comscore.com,Web & display trackers,blackout-seed
+crwdcntrl.net,Web & display trackers,blackout-seed
+demdex.net,Web & display trackers,blackout-seed
+everesttech.net,Web & display trackers,blackout-seed
+factual.com,Web & display trackers,blackout-seed
+id5-sync.com,Web & display trackers,blackout-seed
+krxd.net,Web & display trackers,blackout-seed
+liveintent.com,Web & display trackers,blackout-seed
+lotame.com,Web & display trackers,blackout-seed
+mathtag.com,Web & display trackers,blackout-seed
+ml314.com,Web & display trackers,blackout-seed
+omtrdc.net,Web & display trackers,blackout-seed
+placeiq.com,Web & display trackers,blackout-seed
+quantserve.com,Web & display trackers,blackout-seed
+rlcdn.com,Web & display trackers,blackout-seed
+scorecardresearch.com,Web & display trackers,blackout-seed
+tapad.com,Web & display trackers,blackout-seed
+turn.com,Web & display trackers,blackout-seed
+zeotap.com,Web & display trackers,blackout-seed

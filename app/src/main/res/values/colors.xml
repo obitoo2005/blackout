@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blackout_bg">#050708</color>
+    <color name="blackout_accent">#C8FF4D</color>
+    <color name="icon_bg">#07100A</color>
+</resources>

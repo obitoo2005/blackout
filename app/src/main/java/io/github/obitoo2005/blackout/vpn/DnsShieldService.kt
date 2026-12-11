@@ -136,7 +136,7 @@ class DnsShieldService : VpnService() {
                     PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
                 ),
             )
-        return builder.build()
+        return builder.establish()
     }
 
     private fun pump(input: FileInputStream, output: FileOutputStream) {
